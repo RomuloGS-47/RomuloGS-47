@@ -8,28 +8,24 @@ Analista de Sistemas em Niterói, RJ · Suporte N1/N2 e sustentação de ERP
   <img src="./assets/light.svg" alt="Rômulo Sacramento, analista de sistemas. Ficha de suporte ERP e arte em caracteres do avatar público.">
 </picture>
 
-Trabalho com suporte a concessionárias. Quando uma NF-e ou NFS-e é rejeitada no Linx Apollo ou no NBS, começo pela mensagem de erro e pelos dados da operação. Anoto no GLPI o que já testei para não repetir trabalho. Se preciso acionar o fornecedor, mando as evidências e depois confirmo com o usuário se voltou a funcionar. Também dou suporte ao CRM Syonet e a rotinas fiscais no Tributei.
+Trabalho com suporte N1/N2 em concessionárias. Quando uma nota é rejeitada no Linx Apollo ou no NBS, confiro a mensagem e os dados da operação antes de mexer no cadastro. Registro no GLPI o que já testei, encaminho as evidências quando preciso do fornecedor e confirmo a correção com quem abriu o chamado. Na mesma rotina, também dou suporte ao Syonet e ao Tributei.
 
-Antes disso, trabalhei com portaria remota, câmeras IP e controle de acesso. Foi assim que comecei a gostar de redes: às vezes o sistema estava em ordem, e o problema era a comunicação com a controladora ou o cabeamento.
+Antes de trabalhar com ERP, instalava e prestava suporte a portaria remota e controle de acesso. Aprendi ali a separar falha de comunicação, problema de cabeamento e configuração do equipamento. Hoje uso essa experiência para estudar sustentação de serviços e redes.
 
-### O que uso nos meus projetos
+## Por onde começar
 
-O [Sistema SAVE](https://github.com/RomuloGS-47/project-pdv) é um PDV de demonstração, feito com **HTML, CSS, JavaScript e Firebase**. Dá para montar um carrinho e testar o que acontece quando o pedido ultrapassa o estoque. Em outros projetos pessoais, uso **TypeScript, Node.js e Next.js** e faço pequenos scripts em **Python e PowerShell**.
+- **[Sistema SAVE](https://github.com/RomuloGS-47/project-pdv)** · Demonstração de caixa para lanchonete. Abra o README e registre uma venda de teste para ver como o carrinho, a baixa no estoque e o relatório se relacionam. O projeto usa JavaScript, com uma integração opcional ao Firebase.
+- **[Instituto Sacramento](https://github.com/RomuloGS-47/Projeto-Instituto-Sacramento)** · Planejamento de um site institucional. Por enquanto o repositório documenta a primeira entrega e como ela será validada.
+- **[Introduction to GitHub](https://github.com/RomuloGS-47/skills-introduction-to-github)** · Meu repositório de estudo do GitHub Skills, de branch até merge.
+- **[RomuloGS-47](https://github.com/RomuloGS-47/RomuloGS-47)** · Este perfil. Os banners claro e escuro e o arcade ficam em [`assets/`](./assets).
 
-No laboratório, uso **Linux, Docker Compose e Nginx**. Pratico consultas **SQL no PostgreSQL** e acompanho a disponibilidade dos serviços com **Prometheus e Grafana**.
+## Do meu laboratório de infraestrutura
 
-### Repositórios no GitHub
+Montei um cenário em que a VPN conectava, mas o ERP não abria pelo nome. Como a porta 443 respondia pelo IP e o DNS devolvia `NXDOMAIN`, revisei a resolução de nomes antes de mexer no túnel. Corrigi o registro no ambiente de teste e voltei pelo mesmo caminho do usuário: o ERP abriu pelo endereço interno.
 
-- **[Sistema SAVE / project-pdv](https://github.com/RomuloGS-47/project-pdv):** PDV de demonstração. Dá para registrar uma venda e verificar a baixa no estoque.
-- **[Projeto-Instituto-Sacramento](https://github.com/RomuloGS-47/Projeto-Instituto-Sacramento):** planejamento inicial do site. O repositório tem a documentação, ainda sem aplicação publicada.
-- **[skills-introduction-to-github](https://github.com/RomuloGS-47/skills-introduction-to-github):** exercício do GitHub Skills.
-- **[RomuloGS-47](https://github.com/RomuloGS-47/RomuloGS-47):** código deste perfil, com os banners e o arcade de contribuições.
+Nesse laboratório uso Linux, Docker Compose, Nginx e PostgreSQL. No Prometheus e no Grafana, acompanho a disponibilidade dos serviços e as conexões do banco. Em outros projetos pessoais, já usei TypeScript, Node.js e Next.js; para tarefas pontuais, uso Python e PowerShell.
 
-### Um chamado que montei no laboratório
-
-A VPN conectava, mas o ERP não abria pelo nome. A porta TCP 443 respondia pelo IP; a consulta DNS devolvia `NXDOMAIN`. Corrigi o registro no ambiente de teste e confirmei o acesso pelo nome. Nesse caso, o túnel estava funcionando. O problema era encontrar o endereço do ERP.
-
-### Atividade no GitHub
+## Atividade no GitHub
 
 [![Calendário público das contribuições, com labirinto animado e cartões de atividade e tecnologias](assets/arcade-contribuicoes.svg)](https://raw.githubusercontent.com/RomuloGS-47/RomuloGS-47/main/assets/arcade-contribuicoes.svg)
 
