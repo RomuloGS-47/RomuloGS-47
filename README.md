@@ -2,7 +2,11 @@
 
 Analista de Sistemas em Niterói, RJ · Suporte N1/N2 e sustentação de ERP
 
-[![Calendário público das contribuições, com labirinto animado e cartões de atividade e tecnologias](assets/arcade-contribuicoes.svg)](https://raw.githubusercontent.com/RomuloGS-47/RomuloGS-47/main/assets/arcade-contribuicoes.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg">
+  <img src="./assets/light.svg" alt="Rômulo Sacramento, suporte N1/N2 e sustentação de ERP. Ao lado, um diagnóstico de DNS do laboratório.">
+</picture>
 
 Trabalho com suporte a concessionárias. Quando uma NF-e ou NFS-e é rejeitada no Linx Apollo ou no NBS, começo pela mensagem de erro e pelos dados da operação. Anoto no GLPI o que já testei para não repetir trabalho. Se preciso acionar o fornecedor, mando as evidências e depois confirmo com o usuário se voltou a funcionar. Também dou suporte ao CRM Syonet e a rotinas fiscais no Tributei.
 
@@ -17,5 +21,9 @@ No laboratório, uso **Linux, Docker Compose e Nginx**. Pratico consultas **SQL 
 ### Um chamado que montei no laboratório
 
 A VPN conectava, mas o ERP não abria pelo nome. A porta TCP 443 respondia pelo IP; a consulta DNS devolvia `NXDOMAIN`. Corrigi o registro no ambiente de teste e confirmei o acesso pelo nome. Nesse caso, o túnel estava funcionando. O problema era encontrar o endereço do ERP.
+
+### Atividade no GitHub
+
+[![Calendário público das contribuições, com labirinto animado e cartões de atividade e tecnologias](assets/arcade-contribuicoes.svg)](https://raw.githubusercontent.com/RomuloGS-47/RomuloGS-47/main/assets/arcade-contribuicoes.svg)
 
 **EN:** I work in ERP application support and use my home lab to practice network troubleshooting and infrastructure monitoring.
