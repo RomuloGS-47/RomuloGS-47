@@ -2,6 +2,8 @@
 
 Analista de Sistemas em Niterói, RJ · Suporte N1/N2 e sustentação de ERP
 
+![Ícones de suporte, ERP e redes](assets/icones-tecnicos.svg)
+
 Trabalho com suporte a concessionárias. Quando uma nota rejeita no Linx Apollo ou no NBS, começo pela mensagem de erro e pelos dados da operação. Registro no GLPI o que já testei para não repetir trabalho. Se preciso acionar o fornecedor, mando as evidências e depois confirmo com o usuário se voltou a funcionar.
 
 Antes disso, trabalhei com portaria remota, câmeras IP e controle de acesso. Foi ali que comecei a gostar da parte de redes. Hoje estudo infraestrutura e monitoramento no meu laboratório.
