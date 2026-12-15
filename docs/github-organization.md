@@ -1,6 +1,12 @@
 # Organização Recomendada do GitHub
 
-Este documento define como o GitHub deve ser organizado para funcionar como portfólio profissional e base pública de evolução técnica.
+Este documento separa o que já está publicado das ideias para organizar o portfólio. Os nomes nas seções de planejamento são sugestões, não repositórios publicados nem entregas concluídas.
+
+## O que está publicado
+
+- [Sistema SAVE](https://github.com/RomuloGS-47/project-pdv): demonstração de um ponto de venda.
+- [Instituto Sacramento](https://github.com/RomuloGS-47/Projeto-Instituto-Sacramento): repositório reservado para o site; ainda sem aplicação publicada.
+- [Introduction to GitHub](https://github.com/RomuloGS-47/skills-introduction-to-github): exercício do GitHub Skills, não um projeto de produto.
 
 ---
 
