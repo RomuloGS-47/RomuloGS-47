@@ -1,29 +1,17 @@
-![Rômulo Sacramento — Analista de Sistemas, sustentação de aplicações, ERP e monitoramento](assets/perfil.svg)
+# Rômulo Sacramento
 
-<p align="center"><a href="#projeto-público">Projeto público</a> · <a href="#caso-de-laboratório">Caso de laboratório</a> · <a href="#english-summary">English summary</a></p>
+Analista de Sistemas em Niterói, RJ · Suporte N1/N2 e sustentação de ERP
 
-Sou formado em Análise e Desenvolvimento de Sistemas e trabalho com suporte N1/N2 em concessionárias. Atendo chamados de acesso, faturamento e integração no **Linx Apollo/Bravos**, **NBS** e **CRM Syonet**. Meu ponto de partida é entender o que parou e quem foi afetado. Registro no GLPI o que já testei e valido a correção com o usuário.
+Trabalho com suporte a concessionárias. Quando uma nota rejeita no Linx Apollo ou no NBS, começo pela mensagem de erro e pelos dados da operação. Registro no GLPI o que já testei para não repetir trabalho. Se preciso acionar o fornecedor, mando as evidências e depois confirmo com o usuário se voltou a funcionar.
 
-## Projeto público
+Antes disso, trabalhei com portaria remota, câmeras IP e controle de acesso. Foi ali que comecei a gostar da parte de redes. Hoje estudo infraestrutura e monitoramento no meu laboratório.
 
-### [Sistema SAVE · PDV de demonstração](https://github.com/RomuloGS-47/project-pdv)
+### Um chamado que montei no laboratório
 
-Protótipo de ponto de venda em JavaScript e Firebase. Dá para testar o carrinho e conferir se o sistema bloqueia uma quantidade maior que o estoque. A demonstração usa dados fictícios e não grava vendas.
+A VPN conectava, mas o ERP não abria pelo nome. Testei a porta 443: pelo IP, respondia. O DNS devolvia `NXDOMAIN`. Corrigi o registro no ambiente de teste e refiz o acesso pelo nome. Esse cenário me ajudou a ver na prática por que uma VPN conectada não garante que o usuário consiga chegar ao sistema.
 
-**[Como rodar e testar](https://github.com/RomuloGS-47/project-pdv#abra-a-demonstra%C3%A7%C3%A3o)**
+### Um projeto para testar
 
-## Caso de laboratório
+**[Sistema SAVE](https://github.com/RomuloGS-47/project-pdv)**: um ponto de venda simples para lanchonetes. No modo demo, dá para montar um carrinho e tentar pedir mais unidades do que o estoque permite. [O passo a passo está no README do projeto.](https://github.com/RomuloGS-47/project-pdv#abra-a-demonstra%C3%A7%C3%A3o)
 
-### A VPN conectava, mas o ERP não abria
-
-O servidor respondia pela porta **TCP 443** quando acessado pelo IP, mas a consulta pelo nome retornava **NXDOMAIN**. Isso separou o problema de resolução de nomes de uma falha no túnel. Depois de ajustar o registro DNS no ambiente simulado, validei o acesso pelo endereço interno do ERP.
-
-**No laboratório:** Linux, Docker Compose, Nginx e PostgreSQL, com Prometheus e Grafana para observar disponibilidade e métricas. Ambiente de estudo com dados fictícios, separado do meu trabalho.
-
-## Como documento um projeto
-
-Deixo três coisas fáceis de encontrar: **como rodar, o que mudou e como verificar se funcionou**.
-
-## English summary
-
-I work in **ERP application support**, handling access, invoicing and integration issues. In my personal lab, I practice infrastructure monitoring and document incidents from the first alert to recovery. The public point-of-sale demo above runs with sample data.
+**EN:** I work in ERP application support. I use my home lab to practice network troubleshooting and infrastructure monitoring.
