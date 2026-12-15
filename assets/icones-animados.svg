@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="54" viewBox="0 0 390 54" role="img" aria-labelledby="title">
+<title id="title">Suporte, ERP e redes</title>
+<style>
+:root{color:#263b48;--edge:#d8e4eb;--fill:#f3f7f9;--accent:#087d71}
+@media(prefers-color-scheme:dark){:root{color:#e1edf4;--edge:#314754;--fill:#17242e;--accent:#70dfbd}}
+.box{fill:var(--fill);stroke:var(--edge)}.line{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.mark{stroke:var(--accent)}text{font-family:system-ui,sans-serif;font-size:17px;font-weight:600;fill:currentColor}
+.caret{animation:cursor 2.2s steps(1,end) 2}.cmd{animation:type 2.2s ease-out 2;stroke-dasharray:14}.ring{animation:scan 2.2s ease-in-out .12s 2}.packet{fill:var(--accent);stroke:none;opacity:0}.packet-a{animation:send-a 2.2s ease-out .24s 2}.packet-b{animation:send-b 2.2s ease-out .24s 2}
+@keyframes cursor{0%,35%,74%,100%{opacity:1}36%,75%{opacity:0}}
+@keyframes type{0%,10%{stroke-dashoffset:14}36%,100%{stroke-dashoffset:0}}
+@keyframes scan{0%,16%,100%{transform:translateY(0);opacity:1}47%{transform:translateY(-5px);opacity:.85}73%{transform:translateY(5px);opacity:.7}}
+@keyframes send-a{0%,18%,100%{opacity:0;transform:translate(0,0)}24%{opacity:1}46%{opacity:1;transform:translate(0,8px)}64%{opacity:1;transform:translate(-7px,8px)}81%{opacity:.8;transform:translate(-7px,17px)}90%{opacity:0;transform:translate(-7px,17px)}}
+@keyframes send-b{0%,29%,100%{opacity:0;transform:translate(0,0)}35%{opacity:1}49%{opacity:1;transform:translate(0,8px)}66%{opacity:1;transform:translate(7px,8px)}82%{opacity:.8;transform:translate(7px,17px)}92%{opacity:0;transform:translate(7px,17px)}}
+@media(prefers-reduced-motion:reduce){.caret,.cmd,.ring,.packet{animation:none}}
+</style>
+<rect class="box" x="1" y="5" rx="9" width="133" height="43"/><rect class="box" x="143" y="5" rx="9" width="107" height="43"/><rect class="box" x="259" y="5" rx="9" width="130" height="43"/>
+<g class="line" transform="translate(15 17)"><rect width="22" height="18" rx="3"/><path class="cmd mark" d="m5 5 4 4-4 4"/><path class="caret mark" d="M12 13h5"/></g><text x="47" y="33">Suporte</text>
+<g class="line" transform="translate(157 16)"><ellipse cx="11" cy="4" rx="9" ry="3"/><path d="M2 4v13c0 4 18 4 18 0V4"/><path class="ring mark" d="M2 11c0 4 18 4 18 0"/></g><text x="189" y="33">ERP</text>
+<g class="line" transform="translate(273 16)"><path d="M11 5v7M4 18v-6h14v6"/><circle class="mark" cx="11" cy="3" r="2.7"/><circle class="packet packet-a" cx="11" cy="4" r="2.2"/><circle class="packet packet-b" cx="11" cy="4" r="2.2"/><circle cx="4" cy="20" r="2.4"/><circle cx="18" cy="20" r="2.4"/></g><text x="305" y="33">Redes</text>
+</svg>
