@@ -1,32 +1,77 @@
-# Rômulo Sacramento
+<!-- SacramentoOS | Profile Terminal -->
+<div align="center">
 
-Analista de Sistemas em Niterói, RJ · Suporte N1/N2 e sustentação de ERP
+![SacramentoOS terminal — Rômulo Sacramento, Systems Analyst; animated infrastructure lab](./assets/sacramento-terminal.svg)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg">
-  <img src="./assets/light.svg" alt="Rômulo Sacramento, analista de sistemas. Ficha de suporte ERP e arte em caracteres do avatar público.">
-</picture>
+**Suporte de Aplicações · IT Operations · Infraestrutura em evolução**
 
-Trabalho com suporte N1/N2 em concessionárias. Quando uma nota é rejeitada no Linx Apollo ou no NBS, confiro a mensagem e os dados da operação antes de mexer no cadastro. Registro no GLPI o que já testei, encaminho as evidências quando preciso do fornecedor e confirmo a correção com quem abriu o chamado. Na mesma rotina, também dou suporte ao Syonet e ao Tributei.
+`Linux` · `Docker` · `Nginx` · `PostgreSQL` · `Prometheus` · `Grafana` · `Git`
 
-Antes de trabalhar com ERP, instalava e prestava suporte a portaria remota e controle de acesso. Aprendi ali a separar falha de comunicação, problema de cabeamento e configuração do equipamento. Hoje uso essa experiência para estudar sustentação de serviços e redes.
+</div>
 
-## Por onde começar
+## `$ whoami`
 
-- **[Sistema SAVE](https://github.com/RomuloGS-47/project-pdv)** · Demonstração de caixa para lanchonete. Abra o README e registre uma venda de teste para ver como o carrinho, a baixa no estoque e o relatório se relacionam. O projeto usa JavaScript, com uma integração opcional ao Firebase.
-- **[Instituto Sacramento](https://github.com/RomuloGS-47/Projeto-Instituto-Sacramento)** · Planejamento de um site institucional. Por enquanto o repositório documenta a primeira entrega e como ela será validada.
-- **[Introduction to GitHub](https://github.com/RomuloGS-47/skills-introduction-to-github)** · Meu repositório de estudo do GitHub Skills, de branch até merge.
-- **[RomuloGS-47](https://github.com/RomuloGS-47/RomuloGS-47)** · Este perfil. Os banners claro e escuro e o arcade ficam em [`assets/`](./assets).
+Sou Rômulo Sacramento, analista de sistemas formado em Análise e Desenvolvimento de Sistemas, com experiência em suporte N1/N2, sustentação de ERP e investigação de incidentes.
 
-## Do meu laboratório de infraestrutura
+Atuo em ambientes de concessionárias, com Linx Apollo, NBS, Syonet e GLPI. Minha rotina envolve diagnóstico de falhas, integrações, registros fiscais, análise de evidências e documentação. Minha experiência anterior com redes e controle de acesso complementa esse trabalho.
 
-Montei um cenário em que a VPN conectava, mas o ERP não abria pelo nome. Como a porta 443 respondia pelo IP e o DNS devolvia `NXDOMAIN`, revisei a resolução de nomes antes de mexer no túnel. Corrigi o registro no ambiente de teste e voltei pelo mesmo caminho do usuário: o ERP abriu pelo endereço interno.
+```yaml
+identity:
+  location: Niterói, RJ · Brazil
+  role: Systems Analyst
+  focus: [IT Operations, Infrastructure, Observability]
+  mission: Diagnose. Automate. Keep learning.
+```
 
-Nesse laboratório uso Linux, Docker Compose, Nginx e PostgreSQL. No Prometheus e no Grafana, acompanho a disponibilidade dos serviços e as conexões do banco. Em outros projetos pessoais, já usei TypeScript, Node.js e Next.js; para tarefas pontuais, uso Python e PowerShell.
+## `$ ls ~/stack`
 
-## Atividade no GitHub
+| Camada | Ferramentas |
+| :--- | :--- |
+| Sistemas e redes | Linux, Windows, TCP/IP, MikroTik |
+| Infraestrutura | Docker Compose, Nginx, PostgreSQL |
+| Observabilidade | Prometheus, Grafana |
+| Automação e código | Python, PowerShell, JavaScript, TypeScript |
+| Desenvolvimento | Node.js, Next.js, Git, GitHub |
+| Operações | GLPI, ERP, SQL, documentação técnica |
 
-[![Calendário público das contribuições, com labirinto animado e cartões de atividade e tecnologias](assets/arcade-contribuicoes.svg)](https://raw.githubusercontent.com/RomuloGS-47/RomuloGS-47/main/assets/arcade-contribuicoes.svg)
+## `$ ls ~/projects`
 
-**EN:** I work in ERP application support and use my home lab to practice network troubleshooting and infrastructure monitoring.
+| Repositório | O que explorar |
+| :--- | :--- |
+| [**Sistema SAVE**](https://github.com/RomuloGS-47/project-pdv) | Demonstração de PDV com carrinho, estoque e relatórios; JavaScript e integração opcional com Firebase. |
+| [**Instituto Sacramento**](https://github.com/RomuloGS-47/Projeto-Instituto-Sacramento) | Planejamento e documentação de um site institucional. |
+| [**GitHub Skills**](https://github.com/RomuloGS-47/skills-introduction-to-github) | Prática de branches, commits e merge. |
+| [**SacramentoOS // Profile**](https://github.com/RomuloGS-47/RomuloGS-47) | Identidade visual, terminal animado e arcade de contribuições. |
+
+## `$ journalctl -u homelab`
+
+**Laboratório pessoal — infraestrutura e observabilidade**
+
+```text
+Docker Compose
+├── nginx        → serviço web
+├── postgres     → banco de dados
+├── exporters    → coleta de métricas
+├── prometheus   → monitoramento
+└── grafana      → visualização
+```
+
+Em um cenário de teste, uma VPN conectava, mas o ERP não abria pelo nome. A porta 443 respondia pelo IP, enquanto o DNS retornava `NXDOMAIN`. Revisei a resolução de nomes, corrigi o registro no laboratório e validei novamente pelo endereço interno.
+
+**Próximo foco:** aprofundar Linux, redes, monitoramento de serviços, automação e práticas de DevOps.
+
+## `$ git log --activity`
+
+[![Arcade histórico de contribuições com dados de 14/12/2026](./assets/arcade-contribuicoes.svg)](https://github.com/RomuloGS-47?tab=overview)
+
+*Arcade com dados consultados em 14/12/2026; para a atividade atual, consulte o gráfico nativo do GitHub.*
+
+## `$ cat about.en`
+
+I am a Systems Analyst with experience in ERP application support, incident troubleshooting and technical documentation. I use my personal lab to develop practical skills in Linux, containerization, networking and infrastructure monitoring.
+
+<div align="center">
+
+`[ SACRAMENTO_OS ]` · **BUILD / DEBUG / DOCUMENT**
+
+</div>
