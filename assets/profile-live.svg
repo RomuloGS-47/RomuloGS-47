@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 150" width="1100" height="150" role="img"><title>PROFILE TELEMETRY — awaiting first successful run</title><rect x="1" y="1" width="1098" height="148" rx="16" fill="#101519" stroke="#b99352" stroke-width="2"/><g font-family="monospace"><text x="25" y="40" font-size="22" fill="#e5c17d" font-weight="bold">SACRAMENTO // PROFILE TELEMETRY</text><text x="25" y="78" font-size="17" fill="#75e7aa">$ telemetry --init</text><text x="25" y="111" font-size="15" fill="#a1ada7">Awaiting first successful GitHub Actions run. No metrics published yet.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="410" viewBox="0 0 1100 410" role="img"><title>SacramentoOS public GitHub statistics</title><style>text{font-family:ui-monospace,Consolas,monospace;fill:#edf0e8}
+.gold{fill:#e5c17d}.muted{fill:#a1ada7}.green{fill:#75e7aa}
+.runner{animation:run 8s linear infinite;transform-origin:0 0}
+@keyframes run{0%{transform:translateX(0px)}100%{transform:translateX(928px)}}
+@media(prefers-reduced-motion:reduce){.runner{animation:none}}</style><rect x="1" y="1" width="1098" height="408" rx="16" fill="#101519" stroke="#b99352" stroke-width="2"/><path d="M24 56H1076" stroke="#50452f"/><circle cx="29" cy="28" r="5" fill="#e5c17d"/><circle cx="45" cy="28" r="5" fill="#707e77"/><circle cx="61" cy="28" r="5" fill="#75e7aa"/>
+<text x="84" y="34" font-size="18" class="gold" font-weight="bold">SACRAMENTO // PROFILE TELEMETRY</text>
+<text x="1074" y="34" font-size="13" class="muted" text-anchor="end">2025-12-14 / 2026-12-19</text>
+<rect x="24" y="76" width="342" height="78" rx="8" fill="#192226" stroke="#394b42"/>
+<text x="40" y="100" font-size="13" class="muted" >CONTRIBUTIONS</text>
+<text x="40" y="137" font-size="30" class="green" font-weight="bold">32</text>
+<rect x="378" y="76" width="342" height="78" rx="8" fill="#192226" stroke="#394b42"/>
+<text x="394" y="100" font-size="13" class="muted" >PUBLIC REPOS</text>
+<text x="394" y="137" font-size="30" class="green" font-weight="bold">4</text>
+<rect x="732" y="76" width="342" height="78" rx="8" fill="#192226" stroke="#394b42"/>
+<text x="748" y="100" font-size="13" class="muted" >STARS RECEIVED</text>
+<text x="748" y="137" font-size="30" class="green" font-weight="bold">0</text>
+<rect x="24" y="166" width="342" height="78" rx="8" fill="#192226" stroke="#394b42"/>
+<text x="40" y="190" font-size="13" class="muted" >FOLLOWERS</text>
+<text x="40" y="227" font-size="30" class="green" font-weight="bold">3</text>
+<rect x="378" y="166" width="342" height="78" rx="8" fill="#192226" stroke="#394b42"/>
+<text x="394" y="190" font-size="13" class="muted" >ACTIVE DAYS</text>
+<text x="394" y="227" font-size="30" class="green" font-weight="bold">6</text>
+<rect x="732" y="166" width="342" height="78" rx="8" fill="#192226" stroke="#394b42"/>
+<text x="748" y="190" font-size="13" class="muted" >BEST STREAK / DAYS</text>
+<text x="748" y="227" font-size="30" class="green" font-weight="bold">3</text>
+<text x="24" y="283" font-size="16" class="gold" >$ achievements --verified</text>
+<rect x="24" y="298" width="253" height="74" rx="8" fill="#192226" stroke="#75e7aa"/>
+<text x="36" y="318" font-size="12" class="gold" >FIRST SIGNAL</text>
+<text x="36" y="338" font-size="13" class="green" >UNLOCKED</text>
+<text x="36" y="358" font-size="13" class="muted" >1/1</text>
+<rect x="289" y="298" width="253" height="74" rx="8" fill="#192226" stroke="#66766c"/>
+<text x="301" y="318" font-size="12" class="gold" >TEN ACTIVE DAYS</text>
+<text x="301" y="338" font-size="13" class="muted" >IN PROGRESS</text>
+<text x="301" y="358" font-size="13" class="muted" >6/10</text>
+<rect x="554" y="298" width="253" height="74" rx="8" fill="#192226" stroke="#66766c"/>
+<text x="566" y="318" font-size="12" class="gold" >CENTURY</text>
+<text x="566" y="338" font-size="13" class="muted" >IN PROGRESS</text>
+<text x="566" y="358" font-size="13" class="muted" >32/100</text>
+<rect x="819" y="298" width="253" height="74" rx="8" fill="#192226" stroke="#66766c"/>
+<text x="831" y="318" font-size="12" class="gold" >WEEK STREAK</text>
+<text x="831" y="338" font-size="13" class="muted" >IN PROGRESS</text>
+<text x="831" y="358" font-size="13" class="muted" >3/7</text>
+<text x="24" y="395" font-size="12" class="muted" >Source: GitHub API · returned calendar period · custom milestones</text>
+</svg>
