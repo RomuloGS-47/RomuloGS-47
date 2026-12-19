@@ -60,11 +60,17 @@ Em um cenário de teste, uma VPN conectava, mas o ERP não abria pelo nome. A po
 
 **Próximo foco:** aprofundar Linux, redes, monitoramento de serviços, automação e práticas de DevOps.
 
-## `$ git log --activity`
+## `$ telemetry --live`
 
-[![Arcade histórico de contribuições com dados de 14/12/2026](./assets/arcade-contribuicoes.svg)](https://github.com/RomuloGS-47?tab=overview)
+![SacramentoOS — métricas públicas e conquistas](./assets/profile-live.svg)
 
-*Arcade com dados consultados em 14/12/2026; para a atividade atual, consulte o gráfico nativo do GitHub.*
+![SacramentoOS — arcade do calendário de contribuições](./assets/arcade-live.svg)
+
+[![GitHub Actions](https://github.com/RomuloGS-47/RomuloGS-47/actions/workflows/sacramento-telemetry.yml/badge.svg)](https://github.com/RomuloGS-47/RomuloGS-47/actions/workflows/sacramento-telemetry.yml)
+
+Atualização diária prevista às 06h17 (Brasília). Dados do GitHub, conquistas personalizadas e animação decorativa. O cartão mostra a data final do calendário consultado; consulte o [workflow](https://github.com/RomuloGS-47/RomuloGS-47/actions/workflows/sacramento-telemetry.yml) para confirmar a última execução.
+
+[Arcade histórico (14/12/2026)](./assets/arcade-contribuicoes.svg) · [Gráfico nativo do GitHub](https://github.com/RomuloGS-47?tab=overview) · [Documentação da telemetria](./docs/telemetry.md)
 
 ## `$ cat about.en`
 
