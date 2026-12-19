@@ -18,6 +18,11 @@ class TelemetryTests(unittest.TestCase):
     def test_streaks(self):
         self.assertEqual(streaks([1,1,0,2,2,2,0]),(3,3))
         self.assertEqual(streaks([1,0,0]),(0,1))
+    def test_short_calendar(self):
+        self.data["days"]=self.data["days"][:10]
+        stats,arcade=render(self.data)
+        self.assertIn("2026-01-01 / 2026-01-10",stats)
+        self.assertIn("10 active days",arcade)
     def test_bad_total(self):
         self.data["total"]=22
         with self.assertRaises(ValueError): validate(self.data)

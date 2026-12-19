@@ -60,10 +60,10 @@ def validate(data):
     days = data["days"]
     dates = [dt.date.fromisoformat(d["date"]) for d in days]
     counts = [d["contributionCount"] for d in days]
-    if not 350 <= len(days) <= 370 or dates != sorted(set(dates)):
-        raise ValueError("Incomplete contribution calendar")
+    if not 1 <= len(days) <= 371 or dates != sorted(set(dates)):
+        raise ValueError(f"Invalid calendar: {len(days)} dates, expected 1–371 unique sorted dates")
     if any(b-a != dt.timedelta(days=1) for a,b in zip(dates, dates[1:])):
-        raise ValueError("Missing calendar days")
+        raise ValueError(f"Missing calendar days: received {len(days)} dates from {dates[0]} to {dates[-1]}")
     if any(type(n) is not int or n < 0 for n in counts):
         raise ValueError("Invalid daily contribution counts")
     for key in ("total","repos","stars","followers"):
@@ -102,18 +102,18 @@ def render(data):
     stamp = dates[-1].isoformat()
     a = [svg_start("SacramentoOS public GitHub statistics", 410),
          text(84,34,"SACRAMENTO // PROFILE TELEMETRY",18,"gold",'font-weight="bold"'),
-         text(1074,34,"THROUGH "+stamp,13,"muted",'text-anchor="end"')]
-    for i,(label,value) in enumerate([("CONTRIBUTIONS / 12M",data["total"]),("PUBLIC REPOS",data["repos"]),("STARS RECEIVED",data["stars"]),("FOLLOWERS",data["followers"]),("ACTIVE DAYS / 12M",active),("BEST STREAK / DAYS",best)]):
+         text(1074,34,str(dates[0])+" / "+stamp,13,"muted",'text-anchor="end"')]
+    for i,(label,value) in enumerate([("CONTRIBUTIONS",data["total"]),("PUBLIC REPOS",data["repos"]),("STARS RECEIVED",data["stars"]),("FOLLOWERS",data["followers"]),("ACTIVE DAYS",active),("BEST STREAK / DAYS",best)]):
         x=24+(i%3)*354; y=76+(i//3)*90
         a.extend([rect(x,y,342,78),text(x+16,y+24,label,13,"muted"),text(x+16,y+61,value,30,"green",'font-weight="bold"')])
     a.append(text(24,283,"$ achievements --verified",16,"gold"))
-    for i,(label,value,goal) in enumerate([("FIRST SIGNAL",data["total"],1),("TEN ACTIVE DAYS",active,10),("CENTURY / 12M",data["total"],100),("WEEK STREAK",best,7)]):
+    for i,(label,value,goal) in enumerate([("FIRST SIGNAL",data["total"],1),("TEN ACTIVE DAYS",active,10),("CENTURY",data["total"],100),("WEEK STREAK",best,7)]):
         x=24+i*265; y=298; achieved=value>=goal
         color="#75e7aa" if achieved else "#66766c"
         a.extend([rect(x,y,253,74,stroke=color),text(x+12,y+20,label,12,"gold"),text(x+12,y+40,"UNLOCKED" if achieved else "IN PROGRESS",13,"green" if achieved else "muted"),text(x+12,y+60,f"{min(value,goal)}/{goal}",13,"muted")])
-    a.append(text(24,395,"Source: GitHub API · custom milestones, not official GitHub badges",12,"muted"))
+    a.append(text(24,395,"Source: GitHub API · returned calendar period · custom milestones",12,"muted"))
     a.append("</svg>")
-    b=[svg_start("SacramentoOS contribution arcade, daily public-profile calendar", 330),text(84,34,"SACRAMENTO // CONTRIBUTION ARCADE",18,"gold",'font-weight="bold"'),text(1074,34,"THROUGH "+stamp,13,"muted",'text-anchor="end"'),text(24,80,f"{data['total']} contributions  /  {active} active days  /  streak: {current} d",15,"green")]
+    b=[svg_start("SacramentoOS contribution arcade, returned public-profile calendar", 330),text(84,34,"SACRAMENTO // CONTRIBUTION ARCADE",18,"gold",'font-weight="bold"'),text(1074,34,str(dates[0])+" / "+stamp,13,"muted",'text-anchor="end"'),text(24,80,f"{data['total']} contributions  /  {active} active days  /  streak: {current} d",15,"green")]
     start=dates[0]-dt.timedelta(days=(dates[0].weekday()+1)%7)
     palette=["#202b2e","#215740","#29835b","#45b37e","#8aefaa"]
     for date,count in zip(dates,counts):
