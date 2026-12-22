@@ -4,7 +4,7 @@
 @keyframes run{0%{transform:translateX(0px)}100%{transform:translateX(928px)}}
 @media(prefers-reduced-motion:reduce){.runner{animation:none}}</style><rect x="1" y="1" width="1098" height="408" rx="16" fill="#101519" stroke="#b99352" stroke-width="2"/><path d="M24 56H1076" stroke="#50452f"/><circle cx="29" cy="28" r="5" fill="#e5c17d"/><circle cx="45" cy="28" r="5" fill="#707e77"/><circle cx="61" cy="28" r="5" fill="#75e7aa"/>
 <text x="84" y="34" font-size="18" class="gold" font-weight="bold">SACRAMENTO // PROFILE TELEMETRY</text>
-<text x="1074" y="34" font-size="13" class="muted" text-anchor="end">2025-12-21 / 2026-12-21</text>
+<text x="1074" y="34" font-size="13" class="muted" text-anchor="end">2025-12-21 / 2026-12-22</text>
 <rect x="24" y="76" width="342" height="78" rx="8" fill="#192226" stroke="#394b42"/>
 <text x="40" y="100" font-size="13" class="muted" >CONTRIBUTIONS</text>
 <text x="40" y="137" font-size="30" class="green" font-weight="bold">32</text>
